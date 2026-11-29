@@ -15,15 +15,10 @@ country: United States
 age: "7 years"
 abv: 62.4
 cask: "New American oak extra heavy char"
-score:               # out of 5, half points OK
-mental_image: ""
+score: 2.5
+mental_image: "Fire breathing demon."
 whiskybase: "https://www.whiskybase.com/whiskies/whisky/298752"
 substack_url: ""
 tags: ["american single cask"]
 ---
-**Nose:** …  
-**Palate:** …  
-**Finish:** …
-{: .npf}
-
-The take: one to three sentences, ~280 characters. This is the review.
+This was way too hot. The nose was hot, the palate was hot, the finish was hot. Holy hot. I could barely pick up notes through it, and even with half water, heat still came through. It did have dark brown sugar bourbon notes, balanced with lighter cherry/cough syrup notes. The rye gave off some spiced cookie. With heavy water, maple syrup, vanilla, cherry, and a smoky char note came out.
