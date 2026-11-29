@@ -15,15 +15,15 @@ country: United States
 age: "7 years"
 abv: 62.3
 cask: "New American oak extra heavy char"
-score:               # out of 5, half points OK
-mental_image: ""
+score: 3.5
+mental_image: "Peace pipe."
 whiskybase: "https://www.whiskybase.com/whiskies/whisky/298751"
 substack_url: ""
 tags: ["american single cask"]
 ---
-**Nose:** …  
-**Palate:** …  
-**Finish:** …
+**Nose:** I didn't get much here.  
+**Palate:** Sage, stewed stone fruit, pie crust. Just a touch of chocolate, more like a chocolate orange.  
+**Finish:** The tail end of the finish is where all the chocolate, malty flavors came out, sustaining the experience. A small puff of smoke.
 {: .npf}
 
-The take: one to three sentences, ~280 characters. This is the review.
+Underwhelming nose; it was hard to find notes. I expected to get more chocolate on the nose and palate, but I found it minimal. The palate/finish contrast was enjoyable. A very interesting whiskey overall.
