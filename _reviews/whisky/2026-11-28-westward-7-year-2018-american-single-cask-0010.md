@@ -15,15 +15,15 @@ country: United States
 age: "7 years"
 abv: 64.7
 cask: "Bergström Pinot Noir French oak barrique finish, cask 0010"
-score:               # out of 5, half points OK
-mental_image: ""
+score: 4
+mental_image: "Not a Beaujolais."
 whiskybase: "https://www.whiskybase.com/whiskies/whisky/298753"
 substack_url: ""
 tags: ["american single cask"]
 ---
-**Nose:** …  
-**Palate:** …  
-**Finish:** …
+**Nose:** Beaujolais, fresh pomegranate, a whiff of chocolate and figs.  
+**Palate:** Grenadine, Red Vines candy, mulling spices, a touch of cough syrup.  
+**Finish:** More grenadine, Fig Newtons, mulling spices, and a long warming heat.
 {: .npf}
 
-The take: one to three sentences, ~280 characters. This is the review.
+I expected a bit more earth given the pinot noir; instead, I found it quite fresh and vibrant. It still had the savory, rich profile I enjoy from a red wine cask, but the grenadine and candy notes provided an interesting perk. It kind of reminded me of a Beaujolais, but sipped with red candies... in the fall. I bet if one drank a quarter of the bottle, then left it to sit for a year, this would be pretty remarkable.
