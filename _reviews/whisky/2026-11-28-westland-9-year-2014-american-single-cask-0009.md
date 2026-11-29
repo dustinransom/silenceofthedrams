@@ -15,15 +15,15 @@ country: United States
 age: "9 years"
 abv: 51.5
 cask: "2nd fill oloroso hogshead finish, cask 0009"
-score:               # out of 5, half points OK
-mental_image: ""
+score: 3.5
+mental_image: "ANTICI... pation."
 whiskybase: "https://www.whiskybase.com/whiskies/whisky/298754"
 substack_url: ""
 tags: ["american single cask"]
 ---
-**Nose:** …  
-**Palate:** …  
-**Finish:** …
+**Nose:** WOW. Decadent. Brownies, cherry cordials, browned butter, chocolate oranges.  
+**Palate:** Typical sherry notes, a bit simplistic and watered down.  
+**Finish:** Reminiscent of the nose, but not as incredible. Enjoyable.
 {: .npf}
 
-The take: one to three sentences, ~280 characters. This is the review.
+The nose on this was divine. Unfortunately, the palate was a bit underwhelming: a fairly narrow Oloroso profile and a little watered down. If the palate matched in depth and complexity, this would be astoundingly quaffable.
