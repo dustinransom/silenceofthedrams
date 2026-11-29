@@ -7,7 +7,6 @@ type: whisky
 format: quick
 date: 2026-11-28
 permalink: /virginia-distillery-co-8-year-2017-american-single-cask-0007/
-published: false     # DRAFT. Delete this line to publish.
 distillery: "Virginia Distillery Co"
 bottler: "American Single Cask"
 region: "Virginia"
