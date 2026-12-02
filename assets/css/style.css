@@ -38,8 +38,8 @@ h2 { font-size: 1.7rem; margin-top: 3rem; }
 
 .review .score { font-family: var(--serif); font-size: 2.4rem; color: var(--amber-dark); margin: 0 0 1rem; }
 .review .score span { font-size: 1.1rem; color: var(--muted); margin-left: .3rem; }
-.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .75rem 1.5rem;
-  padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.facts { margin: 1.25rem 0 1.75rem; padding: 0; border-top: 1px solid var(--line); max-width: 560px; }
+.facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
 .facts dt { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 .facts dd { margin: 0; }
 .review .body h2 { font-size: 1.35rem; margin-top: 2rem; }
