@@ -7,7 +7,6 @@ type: whisky
 format: quick
 date: 2026-11-28
 permalink: /westward-7-year-2018-american-single-cask-0008/
-published: false     # DRAFT. Delete this line to publish.
 distillery: "Westward"
 bottler: "American Single Cask"
 region: "Oregon"
