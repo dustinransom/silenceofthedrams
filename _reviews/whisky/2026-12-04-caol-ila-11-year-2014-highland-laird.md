@@ -3,6 +3,7 @@ title: "Caol Ila 11 Year (2014), Highland Laird"
 type: whisky
 format: quick
 date: 2026-12-04
+date_tasted: 2026-12-04
 permalink: /caol-ila-11-year-2014-highland-laird/
 published: false
 distillery: "Caol Ila"

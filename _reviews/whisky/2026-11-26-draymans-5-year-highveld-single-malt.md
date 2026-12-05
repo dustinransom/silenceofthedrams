@@ -6,6 +6,7 @@ title: "Drayman's 5 Year, Highveld Single Malt"
 type: whisky
 format: quick
 date: 2026-11-26
+date_tasted: 2026-11-26
 permalink: /draymans-5-year-highveld-single-malt/
 distillery: "Drayman's"
 bottler: "Official"

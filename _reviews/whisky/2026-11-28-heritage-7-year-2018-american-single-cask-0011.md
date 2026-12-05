@@ -6,6 +6,7 @@ title: "Heritage 7 Year (2018), American Single Cask 0011"
 type: whisky
 format: quick
 date: 2026-11-28
+date_tasted: 2026-11-28
 permalink: /heritage-7-year-2018-american-single-cask-0011/
 published: false     # DRAFT. Delete this line to publish.
 distillery: "Heritage"

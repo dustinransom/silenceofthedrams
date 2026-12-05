@@ -5,7 +5,8 @@
 title: "Westland 9 Year (2014), American Single Cask 0009"
 type: whisky
 format: quick
-date: 2026-11-28
+date: 2026-12-04
+date_tasted: 2026-11-28
 permalink: /westland-9-year-2014-american-single-cask-0009/
 distillery: "Westland"
 bottler: "American Single Cask"

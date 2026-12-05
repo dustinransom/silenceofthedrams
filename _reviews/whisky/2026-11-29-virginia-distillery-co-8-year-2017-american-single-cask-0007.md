@@ -5,7 +5,8 @@
 title: "Virginia Distillery Co 8 Year (2017), American Single Cask 0007"
 type: whisky
 format: quick
-date: 2026-11-28
+date: 2026-11-29
+date_tasted: 2026-11-28
 permalink: /virginia-distillery-co-8-year-2017-american-single-cask-0007/
 distillery: "Virginia Distillery Co"
 bottler: "American Single Cask"

@@ -33,15 +33,18 @@ N: ...  P: ...  F: ...                         (optional one-liners)
 3.5 · "mental image"
 take: one-to-three sentence verdict
 ```
-1. Copy `templates/quick.md` to `_reviews/whisky/YYYY-MM-DD-slug.md`. Use today's date for `date`
-   unless he gives one. Quick reviews have no price or tasted date. Keep `published: false`.
+1. Copy `templates/quick.md` to `_reviews/whisky/YYYY-MM-DD-slug.md`. Put the tasting date in
+   `date_tasted` (today, unless he gives one). `date` is the **publish date**, not the tasting date: while
+   it's a draft, set `date` and the file name to the tasting date as a placeholder. Quick reviews have no
+   price. Keep `published: false`.
 2. Fill in only what he sent and leave the rest blank. Don't look up ABV, cask etc. List what's
    still blank at the end of your reply so he knows what to fill in later.
 3. Body = optional Nose / Palate / Finish one-liners (each on its own line), then his take
    (tidied, his words). Keep the `{: .npf}` line under N/P/F (it mutes them). Remove the placeholder text and drop any N/P/F line he didn't give. Keep it short.
 4. Commit + push the draft. It's safe because `published: false` keeps it off the site.
    Don't add the whisky log row yet (the archive would link to a hidden page).
-5. When he says "finish <name>": fill in the facts he gives, delete the `published` line, add/update
+5. When he says "finish <name>": fill in the facts he gives, set `date` to today (Pacific time) and
+   rename the file to match (`git mv`; the permalink doesn't change), delete the `published` line, add/update
    the `_data/whisky_log.csv` row with `review` set to the slug, then commit + push.
    "What drafts do I have?" = list reviews with `published: false`.
 Use the full `templates/whisky.md` only when he asks for a long-form review.

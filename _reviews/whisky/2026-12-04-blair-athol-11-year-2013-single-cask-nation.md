@@ -3,6 +3,7 @@ title: "Blair Athol 11 Year (2013), Single Cask Nation"
 type: whisky
 format: quick
 date: 2026-12-04
+date_tasted: 2026-12-04
 permalink: /blair-athol-11-year-2013-single-cask-nation/
 published: false
 distillery: "Blair Athol"

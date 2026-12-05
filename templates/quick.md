@@ -1,11 +1,12 @@
 ---
 # QUICK WHISKY REVIEW: tweet-length. Most fields can stay blank.
 # Drafted from phone notes with published: false (hidden from the site).
-# To finish: fill in any blanks, tidy the take, then delete the "published" line.
+# To finish: fill in any blanks, tidy the take, set date (and the file name) to today, then delete the "published" line.
 title: ""            # e.g. "Springbank 15"
 type: whisky
 format: quick
-date:                # publish date, YYYY-MM-DD (match the file name)
+date:                # publish date, YYYY-MM-DD (match the file name). Set to the day it goes live when finished.
+date_tasted:         # the day he drank it, YYYY-MM-DD
 permalink:           # /short-name/  (same slug as the file name)
 published: false     # DRAFT. Delete this line to publish.
 distillery: ""

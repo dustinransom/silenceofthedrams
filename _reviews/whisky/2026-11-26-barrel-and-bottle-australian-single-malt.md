@@ -6,6 +6,7 @@ title: "Barrel and Bottle Australian Single Malt"
 type: whisky
 format: quick
 date: 2026-11-26
+date_tasted: 2026-11-26
 permalink: /barrel-and-bottle-australian-single-malt/
 distillery: "Unknown"
 bottler: "Barrel and Bottle"

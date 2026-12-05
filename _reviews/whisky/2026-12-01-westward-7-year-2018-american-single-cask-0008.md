@@ -5,7 +5,8 @@
 title: "Westward 7 Year (2018), American Single Cask 0008"
 type: whisky
 format: quick
-date: 2026-11-28
+date: 2026-12-01
+date_tasted: 2026-11-28
 permalink: /westward-7-year-2018-american-single-cask-0008/
 distillery: "Westward"
 bottler: "American Single Cask"

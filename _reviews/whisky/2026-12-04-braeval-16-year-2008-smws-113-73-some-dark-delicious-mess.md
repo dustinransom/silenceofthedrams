@@ -3,6 +3,7 @@ title: "Braeval 16 Year (2008), SMWS 113.73 Some Dark Delicious Mess"
 type: whisky
 format: quick
 date: 2026-12-04
+date_tasted: 2026-12-04
 permalink: /braeval-16-year-2008-smws-113-73-some-dark-delicious-mess/
 published: false
 distillery: "Braeval"
