@@ -7,7 +7,6 @@ type: whisky
 format: quick
 date: 2026-11-28
 permalink: /westland-9-year-2014-american-single-cask-0009/
-published: false     # DRAFT. Delete this line to publish.
 distillery: "Westland"
 bottler: "American Single Cask"
 region: "Washington"
