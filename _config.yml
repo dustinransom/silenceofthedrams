@@ -19,6 +19,10 @@ feed:
 # Default scoring scale (5-star). Older reviews set score_scale: 10 individually.
 score_max: 5
 
+# Picture shown when a link to the site is shared (iMessage, Reddit, Slack...). Add the logo
+# at this path (1200x630 works best) and uncomment the line.
+# share_image: /assets/img/share.png
+
 collections:
   reviews:
     output: true
