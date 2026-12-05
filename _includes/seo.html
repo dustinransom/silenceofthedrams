@@ -43,20 +43,21 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Review",
-    "name": {{ page.title | append: " Review" | jsonify }},
-    "url": {{ canonical | jsonify }},
-    "datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }},
-    "description": {{ seo_desc | jsonify }},
-    "author": { "@type": "Organization", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }} },
-    "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }} },
-    "reviewRating": { "@type": "Rating", "ratingValue": {{ page.score | jsonify }}, "bestRating": {{ scale | jsonify }}, "worstRating": 0 },
-    "itemReviewed": {
-      "@type": "Product",
-      "name": {{ page.title | jsonify }},
-      "category": "Whisky"
-      {%- if page.distillery and page.distillery != "" %},
-      "brand": { "@type": "Brand", "name": {{ page.distillery | jsonify }} }{% endif %}
+    "@type": "Product",
+    "name": {{ page.title | jsonify }},
+    "category": "Whisky",
+    {%- if page.distillery and page.distillery != "" %}
+    "brand": { "@type": "Brand", "name": {{ page.distillery | jsonify }} },
+    {%- endif %}
+    "review": {
+      "@type": "Review",
+      "name": {{ page.title | append: " Review" | jsonify }},
+      "url": {{ canonical | jsonify }},
+      "datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }},
+      "description": {{ seo_desc | jsonify }},
+      "author": { "@type": "Organization", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }} },
+      "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }}, "url": {{ site.url | jsonify }} },
+      "reviewRating": { "@type": "Rating", "ratingValue": {{ page.score | jsonify }}, "bestRating": {{ scale | jsonify }}, "worstRating": 0 }
     }
   }
   </script>
