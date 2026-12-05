@@ -10,6 +10,7 @@ substack_url: "https://posts.silenceofthedrams.com"
 # RSS feed of reviews (free, built into GitHub Pages)
 plugins:
   - jekyll-feed
+  - jekyll-sitemap   # builds /sitemap.xml for Google Search Console
 feed:
   collections:
     reviews:
