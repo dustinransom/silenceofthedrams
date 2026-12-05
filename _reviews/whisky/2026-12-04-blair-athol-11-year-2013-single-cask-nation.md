@@ -19,8 +19,8 @@ substack_url: ""
 tags: []
 ---
 **Nose:** Synthetic candied green apple, old fig newtons, vanilla, golden raisin.  
-**Palate:** Nutty, chocolate, darker fruits, spicy cinnamon candy, still some apple but faint.  
+**Palate:** Nutty, chocolate, darker fruits, spicy cinnamon candy, tea, still some apple but faint.  
 **Finish:** Caramel, apple pie, spices, a touch of smoke, dried figs.
 {: .npf}
 
-The nose was initially off-putting, oddly synthetic. It developed in the glass, still keeping a slightly odd, though interestingly sweet, apple profile. The palate has a lot going on.
+The nose was initially off-putting, oddly synthetic. It developed in the glass, still keeping a slightly odd, though interestingly sweet, apple profile. The palate has a lot going on. Really interesting contrast of fresh and warm, cozy elements. I might rate this a bit higher, but I don't know if I'll remember it in time.
