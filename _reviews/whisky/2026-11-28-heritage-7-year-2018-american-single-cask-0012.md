@@ -8,7 +8,6 @@ format: quick
 date: 2026-11-28
 date_tasted: 2026-11-28
 permalink: /heritage-7-year-2018-american-single-cask-0012/
-published: false     # DRAFT. Delete this line to publish.
 distillery: "Heritage"
 bottler: "American Single Cask"
 region: "Washington"
