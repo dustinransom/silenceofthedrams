@@ -2,10 +2,9 @@
 title: "Inchgower 16 Year (2008), SMWS 18.67 Bloody beautiful!"
 type: whisky
 format: quick
-date: 2026-12-21
+date: 2026-12-22
 date_tasted: 2026-12-21
 permalink: /inchgower-16-year-2008-smws-18-67-bloody-beautiful/
-published: false
 distillery: "Inchgower"
 bottler: "SMWS"
 region: "Speyside"
@@ -15,7 +14,7 @@ abv: 54
 cask: "1st fill hogshead"
 score: 3
 mental_image: "Tropicana bike repairs."
-whiskybase: ""
+whiskybase: "https://www.whiskybase.com/whiskies/whisky/282403"
 substack_url: ""
 tags: []
 ---
