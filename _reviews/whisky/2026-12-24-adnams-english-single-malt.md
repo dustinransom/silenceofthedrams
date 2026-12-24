@@ -2,14 +2,13 @@
 title: "Adnams English Single Malt"
 type: whisky
 format: quick
-date: 2026-12-21
+date: 2026-12-24
 date_tasted: 2026-12-21
 permalink: /adnams-english-single-malt/
-published: false
 distillery: "Adnams"
 bottler: "Official"
 region: "Suffolk"
-country: UK
+country: England
 age: "5 years"
 abv: 40
 cask: "New French oak"
