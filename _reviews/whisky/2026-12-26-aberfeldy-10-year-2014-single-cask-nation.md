@@ -1,14 +1,10 @@
 ---
-# QUICK WHISKY REVIEW: tweet-length. Most fields can stay blank.
-# Drafted from phone notes with published: false (hidden from the site).
-# To finish: fill in any blanks, tidy the take, set date (and the file name) to today, then delete the "published" line.
 title: "Aberfeldy 10 Year (2014), Single Cask Nation"
 type: whisky
 format: quick
-date: 2026-12-22
+date: 2026-12-26
 date_tasted: 2026-12-22
 permalink: /aberfeldy-10-year-2014-single-cask-nation/
-published: false     # DRAFT. Delete this line to publish.
 distillery: "Aberfeldy"
 bottler: "Single Cask Nation"
 region: "Highland"
