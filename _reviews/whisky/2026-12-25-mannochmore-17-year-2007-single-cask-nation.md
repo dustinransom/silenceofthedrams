@@ -1,14 +1,10 @@
 ---
-# QUICK WHISKY REVIEW: tweet-length. Most fields can stay blank.
-# Drafted from phone notes with published: false (hidden from the site).
-# To finish: fill in any blanks, tidy the take, set date (and the file name) to today, then delete the "published" line.
 title: "Mannochmore 17 Year (2007), Single Cask Nation"
 type: whisky
 format: quick
-date: 2026-12-22
+date: 2026-12-25
 date_tasted: 2026-12-22
 permalink: /mannochmore-17-year-2007-single-cask-nation/
-published: false     # DRAFT. Delete this line to publish.
 distillery: "Mannochmore"
 bottler: "Single Cask Nation"
 region: "Speyside"
