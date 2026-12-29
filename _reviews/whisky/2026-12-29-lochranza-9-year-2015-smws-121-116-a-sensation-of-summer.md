@@ -2,10 +2,9 @@
 title: "Lochranza 9 Year (2015), SMWS 121.116 A Sensation of Summer"
 type: whisky
 format: quick
-date: 2026-12-27
+date: 2026-12-29
 date_tasted: 2026-12-27
 permalink: /lochranza-9-year-2015-smws-121-116-a-sensation-of-summer/
-published: false
 distillery: "Lochranza"
 bottler: "SMWS"
 region: "Highland"
@@ -15,7 +14,7 @@ abv: 61.8
 cask: "1st fill ex-bourbon barrel"
 score: 2.5
 mental_image: "Candy incinerator."
-whiskybase: ""
+whiskybase: "https://www.whiskybase.com/whiskies/whisky/282402"
 substack_url: ""
 tags: []
 ---
