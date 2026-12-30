@@ -2,10 +2,9 @@
 title: "Glenfarclas 28 Year (1995), Creetown Distillers"
 type: whisky
 format: quick
-date: 2026-12-27
+date: 2026-12-30
 date_tasted: 2026-12-27
 permalink: /glenfarclas-28-year-1995-creetown-distillers/
-published: false
 distillery: "Glenfarclas"
 bottler: "Whisky Broker"
 region: "Speyside"
